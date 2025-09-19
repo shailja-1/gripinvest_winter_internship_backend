@@ -1,0 +1,2 @@
+# gripinvest_winter_internship_backend
+Mini Investment Platform Internship Project
